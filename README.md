@@ -13,17 +13,17 @@ This folder can be deployed as a static site to Vercel. For the Vercel dashboard
 ## Content and privacy
 
 - Factual project and biography claims are grounded in the CV pages of the private PDF.
-- One user-selected side-profile reference photo is included exactly as extracted from its embedded RGB pixels, without retouching or cropping. The other photo references and private CV contact details are not included.
-- Contact currently points to the public GitHub profile. Add an email only after approving a public address.
-- The hero Earth, satellite, map, forest, Lungwell screen and KYN handwriting-machine diagrams are original CSS illustrations, not live imagery, telemetry, project screenshots or measured results.
+- One user-selected side-profile reference photo is included exactly as extracted from its embedded RGB pixels, without retouching or cropping. The other photo references and phone number are not included. The user explicitly approved publishing `akshayphi87@gmail.com`.
+- Contact links to the approved email address and the public GitHub profile.
+- The hero Earth and Groot map use original SVG artwork. Project-slide diagrams are generated as local SVG scenes; they are illustrations, not live imagery, telemetry, project screenshots or measured results.
 - KYN Write is presented as a proposed platform design. Lungwell is explicitly described as a concept with nothing built yet.
 - Groot's current behavior is described as NASA FIRMS detection display with rule-based alert scoring. Model training and the autonomous analyst remain future plans.
-- The assistant is a local FAQ over this page only. It is not an LLM and cannot access private data.
+- The floating portfolio guide searches the published profile and project content using local browser code. It accepts free-text questions, links answers back to relevant field notes, and says when the site does not contain an answer. It is not a general GPT or hosted LLM and cannot access private data.
 - No authenticated admin is included. A static site cannot provide secure content management without a backend and identity provider.
 
 ## Design and accessibility
 
-Dark-first palette follows the handoff, with a persistent light theme, responsive navigation, keyboard-operated in-page project and profile slideshows, semantic landmarks, a skip link, visible labels and reduced-motion support. The motion button disables decorative transitions and reveals content immediately. No audio, external analytics, tracking or WebGL is used.
+Dark-first palette follows the handoff, with a persistent light theme, responsive navigation, keyboard and touch operated in-page project slideshows, a floating chat guide, semantic landmarks, a skip link, visible labels and reduced-motion support. The motion button disables decorative animation and reveals content immediately. No audio, external analytics, tracking or WebGL is used.
 
 Google Fonts are optional; local sans-serif fallbacks keep the page usable if the font service is unavailable.
 
@@ -45,7 +45,7 @@ Google Fonts are optional; local sans-serif fallbacks keep the page usable if th
 | 3D pointer parallax | Deferred | Static CSS fallback is lower-cost and motion-safe |
 | 3D page flythrough | Deferred | Replaced with ordinary section navigation |
 | Object momentum | Deferred | No draggable object |
-| 3D product flip | Substituted | Accessible project slideshow presents the same details |
+| 3D product flip | Substituted | Accessible project slideshow presents the same details with a per-slide visual |
 | Hyperspace transition | Deferred | Avoids disorienting navigation |
 | Card arc carousel | Deferred | Standard grid supports keyboard and touch better |
 | Focus-frame portrait slider | Deferred | The selected original portrait is displayed as supplied; no additional portraits are approved |
@@ -64,4 +64,4 @@ Google Fonts are optional; local sans-serif fallbacks keep the page usable if th
 
 ## QA status
 
-The source is plain HTML/CSS/JS and was reviewed against the 15-page PDF visually and as extracted text. No automated tests or browser matrix have been run in this environment. Performance, Lighthouse scores, console status, mobile browser rendering and accessibility audit results are unmeasured. These are not claimed as passed.
+The source is plain HTML/CSS/JS and was reviewed against the 15-page PDF visually and as extracted text. JavaScript syntax, diff whitespace, duplicate HTML IDs and referenced local assets were checked successfully. No browser interaction/device matrix, performance, Lighthouse, console or accessibility audit has been run, so those results are unmeasured and are not claimed as passed.
