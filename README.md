@@ -13,16 +13,17 @@ This folder can be deployed as a static site to Vercel. For the Vercel dashboard
 ## Content and privacy
 
 - Factual project and biography claims are grounded in the CV pages of the private PDF.
-- The supplied reference photos and private CV contact details are not included. The portrait panel is an explicitly labeled CSS placeholder pending approval of a public portrait.
+- One user-selected side-profile reference photo is included exactly as extracted from its embedded RGB pixels, without retouching or cropping. The other photo references and private CV contact details are not included.
 - Contact currently points to the public GitHub profile. Add an email only after approving a public address.
-- The hero Earth, satellite, map, forest and healthcare diagrams are original CSS illustrations, not real maps, telemetry, project screenshots or measured results.
+- The hero Earth, satellite, map, forest, Lungwell screen and KYN handwriting-machine diagrams are original CSS illustrations, not live imagery, telemetry, project screenshots or measured results.
+- KYN Write is presented as a proposed platform design. Lungwell is explicitly described as a concept with nothing built yet.
 - Groot's current behavior is described as NASA FIRMS detection display with rule-based alert scoring. Model training and the autonomous analyst remain future plans.
 - The assistant is a local FAQ over this page only. It is not an LLM and cannot access private data.
 - No authenticated admin is included. A static site cannot provide secure content management without a backend and identity provider.
 
 ## Design and accessibility
 
-Dark-first palette follows the handoff, with a persistent light theme, responsive navigation, keyboard-operated project dialogs, semantic landmarks, a skip link, visible labels and reduced-motion support. The motion button disables decorative transitions and reveals content immediately. No audio, external analytics, tracking or WebGL is used.
+Dark-first palette follows the handoff, with a persistent light theme, responsive navigation, keyboard-operated in-page project and profile slideshows, semantic landmarks, a skip link, visible labels and reduced-motion support. The motion button disables decorative transitions and reveals content immediately. No audio, external analytics, tracking or WebGL is used.
 
 Google Fonts are optional; local sans-serif fallbacks keep the page usable if the font service is unavailable.
 
@@ -44,21 +45,21 @@ Google Fonts are optional; local sans-serif fallbacks keep the page usable if th
 | 3D pointer parallax | Deferred | Static CSS fallback is lower-cost and motion-safe |
 | 3D page flythrough | Deferred | Replaced with ordinary section navigation |
 | Object momentum | Deferred | No draggable object |
-| 3D product flip | Substituted | Accessible project dialog presents the same details |
+| 3D product flip | Substituted | Accessible project slideshow presents the same details |
 | Hyperspace transition | Deferred | Avoids disorienting navigation |
 | Card arc carousel | Deferred | Standard grid supports keyboard and touch better |
-| Focus-frame portrait slider | Deferred | No approved portraits supplied for publication |
+| Focus-frame portrait slider | Deferred | The selected original portrait is displayed as supplied; no additional portraits are approved |
 | Before/after hero | Deferred | No verified product-state comparison supplied |
-| Spiral gallery | Deferred | Private source photography is not published |
+| Spiral gallery | Deferred | The selected portrait is shown in the profile only; other private source photography is not published |
 | Image accordion | Deferred | No approved public photo variants |
 | Cylindrical carousel | Deferred | Grid is the standard fallback |
 | Liquid distortion | Deferred | No WebGL or image filter dependency |
 | Organic CTA | Substituted | Clear hover/focus response without obscuring label |
-| Particle portrait | Deferred | Would require an approved portrait |
+| Particle portrait | Deferred | The source portrait is kept untouched and not processed into particles |
 | ASCII animation | Deferred | Optional terminal intro omitted for fast direct access |
 | Dither explosion | Deferred | No decorative page transition |
 | Liquid cursor reveal | Deferred | Pointer-only interaction omitted |
-| Particle disintegration | Deferred | No particle or portrait layer |
+| Particle disintegration | Deferred | The portrait is not processed into an animated layer |
 | Cinematic shader transition | Substituted | CSS atmosphere and simple opacity reveals |
 
 ## QA status

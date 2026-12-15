@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="presentation">
+  <defs>
+    <linearGradient id="terrain" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d302e"/><stop offset=".52" stop-color="#26322a"/><stop offset="1" stop-color="#151d1b"/></linearGradient>
+    <radialGradient id="thermal"><stop stop-color="#fff3c3"/><stop offset=".14" stop-color="#ffcd63"/><stop offset=".34" stop-color="#ff7041" stop-opacity=".88"/><stop offset=".75" stop-color="#df472e" stop-opacity=".22"/><stop offset="1" stop-color="#df472e" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0v48" fill="none" stroke="#dce1d5" stroke-opacity=".07" stroke-width="1"/></pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="900" height="600" fill="url(#terrain)"/>
+  <g fill="none" stroke="#99aa8e" stroke-opacity=".17" stroke-width="2">
+    <path d="M-30 79c104-28 128 33 215 6S326 27 424 67s144 46 218-2 177-28 283 12M-35 129c115-38 154 39 242 7s135-47 217-8 143 51 224 1 170-30 290 7M-20 193c87-18 129 25 213 1s157-58 241-12 155 60 232 20 163-45 251-13M-30 260c106-35 151 20 226 9s172-62 254-24 153 52 234 16 163-39 256 2M-30 341c112-20 160 28 245 7s153-54 232-12 169 53 250 18 149-30 235 5M-20 411c112-34 161 20 249 5s157-58 245-17 147 57 233 18 154-33 224 4M-35 488c103-24 158 30 243 6s157-56 249-11 145 49 234 16 164-25 250 12M-20 548c92-22 145 27 236 3s173-48 252-9 161 45 251 13 134-24 214 11"/>
+    <path d="M74-20c33 68 15 111-10 163s-19 108 26 147 45 101 9 149-45 108-5 182M179-30c44 80 22 121-8 180s-17 114 34 158 40 98 3 143-43 104-5 180M752-25c-38 61-21 115 18 157s40 107-7 154-50 109-6 167 43 105 6 169M844-19c-45 70-26 125 15 169s37 100-6 148-39 110 7 158 29 105 0 162"/>
+  </g>
+  <path d="m236 108 65-37 54 8 37 41 76 4 28 47-30 37 28 48-45 37-11 67-61 31-36-23-44 27-51-37-62-6-20-49 18-47-31-42 31-45z" fill="#344338" fill-opacity=".58" stroke="#a5b29a" stroke-opacity=".23" stroke-width="2"/>
+  <path d="m572 236 57-32 53 23 35 51-21 48 34 33-39 59-57-9-20-46-56-15-19-56z" fill="#39473b" fill-opacity=".49" stroke="#a5b29a" stroke-opacity=".21" stroke-width="2"/>
+  <rect width="900" height="600" fill="url(#grid)"/>
+  <g opacity=".75" filter="url(#blur)"><circle cx="462" cy="241" r="63" fill="url(#thermal)"/><circle cx="625" cy="337" r="43" fill="url(#thermal)"/><circle cx="352" cy="374" r="32" fill="url(#thermal)"/></g>
+  <g fill="#fff0bd" stroke="#ff844b" stroke-width="10" paint-order="stroke">
+    <circle cx="462" cy="241" r="5"/><circle cx="625" cy="337" r="4"/><circle cx="352" cy="374" r="3.5"/><circle cx="526" cy="171" r="3"/>
+  </g>
+  <g fill="none" stroke="#f5a070" stroke-opacity=".55" stroke-width="1.5"><circle cx="462" cy="241" r="23"/><circle cx="462" cy="241" r="42" stroke-dasharray="3 8"/><circle cx="625" cy="337" r="20"/><path d="M462 197v-31h42M625 316v-41h49"/></g>
+  <g fill="#d7e0d9" font-family="monospace" font-size="10" letter-spacing="1.3"><text x="510" y="162">DETECTION / ILLUSTRATIVE</text><text x="679" y="269">THERMAL ANOMALY</text><text x="18" y="574">NASA FIRMS FEED CONCEPT / NOT LIVE TELEMETRY</text></g>
+  <rect width="900" height="600" fill="url(#grid)" opacity=".36"/>
+</svg>
